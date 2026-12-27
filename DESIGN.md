@@ -2,7 +2,7 @@
 
 ## 1. Atmosphere & Identity
 
-A precision thermal workbench built on Native Shell (NSH 0.11.0). The workspace stays calm, restrained, and structured around real calibration decisions: ambient-compensated heating rate, accurate hold countdowns, live multi-series thermal curves, and unambiguous bed-off safety confirmation. Both light (warm porcelain) and dark (warm slate) appearances follow the same semantic token grammar.
+A precision thermal workbench built on Native Shell (NSH 0.11.1). The workspace stays calm, restrained, and structured around real calibration decisions: ambient-compensated heating rate, accurate hold countdowns, live multi-series thermal curves, and unambiguous bed-off safety confirmation. Both light (warm porcelain) and dark (warm slate) appearances follow the same semantic token grammar.
 
 ## 2. Target Platforms
 

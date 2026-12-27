@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
 
 env:
-  NSH_VERSION: v0.11.0
+  NSH_VERSION: v0.11.1
   CARGO_FORK_VERSION: 0.103.0-3
   CARGO_FORK_AUTO_UPDATE: "0"
   CARGO_INCREMENTAL: "0"

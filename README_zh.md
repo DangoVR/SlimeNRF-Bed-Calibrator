@@ -4,7 +4,7 @@
 
 面向 [SlimeVR-Tracker-nRF](https://github.com/jitingcn/SlimeVR-Tracker-nRF) 的精密热床温漂校准工作台。通过私有局域网闭环控制 Bambu Lab 打印机热床作为可控热源，同时经由 [SlimeVR-Tracker-nRF-Receiver](https://github.com/jitingcn/SlimeVR-Tracker-nRF-Receiver) 的 USB HID 接口实时采集全部追踪器温度。
 
-项目采用共享 Rust 控温核心（`bedcal-core`）、Native Shell（`nsh` 0.11.0）原生界面、内嵌前端的单文件本地 Web 服务与命令行工具（`slime-bed-cal`），完整覆盖 Windows 原生桌面、Linux 原生桌面、本地浏览器与 CLI。
+项目采用共享 Rust 控温核心（`bedcal-core`）、Native Shell（`nsh` 0.11.1）原生界面、内嵌前端的单文件本地 Web 服务与命令行工具（`slime-bed-cal`），完整覆盖 Windows 原生桌面、Linux 原生桌面、本地浏览器与 CLI。
 
 ![SlimeNRF 热床温漂校准台浅色工作台](docs/screenshots/workbench-light-zh.png)
 
@@ -165,9 +165,9 @@ slime-bed-cal send-tcal-off
 </details>
 
 <details>
-<summary><strong>从源码构建与打包</strong>（Rust 2024 + NSH 0.11.0）</summary>
+<summary><strong>从源码构建与打包</strong>（Rust 2024 + NSH 0.11.1）</summary>
 
-环境依赖：Rust 稳定版（2024 edition）、`nsh 0.11.0`，Linux 需安装 GTK 4 与 udev 开发库（`libgtk-4-dev libudev-dev pkg-config`）。
+环境依赖：Rust 稳定版（2024 edition）、`nsh 0.11.1`，Linux 需安装 GTK 4 与 udev 开发库（`libgtk-4-dev libudev-dev pkg-config`）。
 
 ```bash
 # 直接运行原生桌面应用

@@ -4,7 +4,7 @@
 
 Precision thermal calibration workbench for [SlimeVR-Tracker-nRF](https://github.com/jitingcn/SlimeVR-Tracker-nRF). It controls a Bambu Lab 3D printer heat bed over your private LAN as a closed-loop thermal chamber while streaming live tracker temperatures from a [SlimeVR-Tracker-nRF-Receiver](https://github.com/jitingcn/SlimeVR-Tracker-nRF-Receiver) over USB HID.
 
-Built with a shared Rust engine (`bedcal-core`), a Native Shell (`nsh` 0.11.0) GUI for Windows and Linux, a self-contained loopback Web UI server, and a scriptable CLI (`slime-bed-cal`).
+Built with a shared Rust engine (`bedcal-core`), a Native Shell (`nsh` 0.11.1) GUI for Windows and Linux, a self-contained loopback Web UI server, and a scriptable CLI (`slime-bed-cal`).
 
 ![SlimeNRF Bed Calibrator Light Workbench](docs/screenshots/workbench-light-en.png)
 
@@ -165,9 +165,9 @@ slime-bed-cal send-tcal-off
 </details>
 
 <details>
-<summary><strong>Build & Package from Source</strong> (Rust 2024 + NSH 0.11.0)</summary>
+<summary><strong>Build & Package from Source</strong> (Rust 2024 + NSH 0.11.1)</summary>
 
-Prerequisites: Rust stable (`edition 2024`), `nsh` `0.11.0`, and GTK 4 dev libraries on Linux (`libgtk-4-dev libudev-dev pkg-config`).
+Prerequisites: Rust stable (`edition 2024`), `nsh` `0.11.1`, and GTK 4 dev libraries on Linux (`libgtk-4-dev libudev-dev pkg-config`).
 
 ```bash
 # Run native desktop app directly

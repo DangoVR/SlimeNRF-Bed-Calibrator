@@ -5,7 +5,7 @@
 
 ## OVERVIEW
 
-Experimental Rust + Native Shell (`nsh 0.11.0`) thermal calibration workbench for `jitingcn/SlimeVR-Tracker-nRF`. Drives a Bambu Lab heat bed over LAN MQTT while reading SlimeNRF tracker temperatures over USB HID and sending receiver console commands over USB CDC. Ships one shared Rust core across three surfaces: Native Desktop (Windows & Linux via `ext/bedcal-native`), Loopback Web UI (`slime-bed-cal web` serving packaged NSH Web assets), and CLI (`slime-bed-cal`).
+Experimental Rust + Native Shell (`nsh 0.11.1`) thermal calibration workbench for `jitingcn/SlimeVR-Tracker-nRF`. Drives a Bambu Lab heat bed over LAN MQTT while reading SlimeNRF tracker temperatures over USB HID and sending receiver console commands over USB CDC. Ships one shared Rust core across three surfaces: Native Desktop (Windows & Linux via `ext/bedcal-native`), Loopback Web UI (`slime-bed-cal web` serving packaged NSH Web assets), and CLI (`slime-bed-cal`).
 
 ## STRUCTURE
 
@@ -22,7 +22,7 @@ slimenrf-bed-calibrator/
 |   |-- components/              # TitleBar, DeviceRail, PrinterDialog, ThermalChart, TrackerGrid, ProfileConfig, LogConsole
 |   `-- pages/                   # WorkbenchPage
 |-- App.tsx / App.test.tsx       # NSH entry point (hidden title bar, close-guard cleanup) and headless UI test suite
-|-- nsh.json / theme.json        # NSH 0.11.0 manifest (target-gated desktop Rust) and light/dark semantic tokens
+|-- nsh.json / theme.json        # NSH 0.11.1 manifest (target-gated desktop Rust) and light/dark semantic tokens
 |-- DESIGN.md                    # Design system, layout spec, and Motion Inventory
 |-- README.md / README_zh.md     # Bilingual user docs
 `-- .github/workflows/ci.yml     # Rust quality, NSH tests, Linux/Windows desktop + CLI/Web packages
